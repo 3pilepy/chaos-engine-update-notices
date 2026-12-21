@@ -1,0 +1,32 @@
+name: Feedback geben / Share feedback
+description: Rückmeldung zur Bedienung oder einen Verbesserungsvorschlag geben / Share usability feedback or a suggestion
+title: "[Feedback] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Diese Meldung ist öffentlich. / This report is public.**
+        Bitte keine Sicherheitslücken, personenbezogenen Daten, Zugangsdaten, Webhook-Adressen, unbereinigten Protokolle oder vollständigen Screenshots posten.
+        Keep vulnerabilities, personal data, credentials, webhook URLs, unredacted logs, and full screenshots out of public issues.
+        [Sicherheitslücke vertraulich melden / Report a vulnerability privately](https://github.com/3pilepy/chaos-engine-update-notices/security/advisories/new)
+  - type: input
+    id: area
+    attributes:
+      label: Bereich der Anwendung / Area of the app
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Was möchtest du uns mitteilen? / What would you like to share?
+      description: Beschreibe, was du tun wolltest und was dir dabei geholfen oder im Weg gestanden hat. / Describe what you wanted to do and what helped or got in your way.
+    validations:
+      required: true
+  - type: checkboxes
+    id: public_check
+    attributes:
+      label: Vor dem Absenden / Before submitting
+      options:
+        - label: Meine Meldung enthält keine vertraulichen Inhalte. / My report contains no confidential information.
+          required: true
