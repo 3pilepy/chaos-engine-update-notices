@@ -1,0 +1,39 @@
+name: Fehler melden / Report a bug
+description: Ein beobachtetes Problem beschreiben / Describe a problem you observed
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Diese Meldung ist öffentlich. / This report is public.**
+        Bitte keine Sicherheitslücken, personenbezogenen Daten, Zugangsdaten, Webhook-Adressen, unbereinigten Protokolle oder vollständigen Screenshots posten.
+        Keep vulnerabilities, personal data, credentials, webhook URLs, unredacted logs, and full screenshots out of public issues.
+        [Sicherheitslücke vertraulich melden / Report a vulnerability privately](https://github.com/3pilepy/chaos-engine-update-notices/security/advisories/new)
+  - type: input
+    id: version
+    attributes:
+      label: Chaos-Engine-Version / Chaos Engine version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zum Nachstellen / Steps to reproduce
+      description: Verwende Beispieldaten. / Use sample data.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Ergebnis und Erwartung / Actual and expected results
+      description: Welches Verhalten oder welcher Fehlercode war sichtbar? / What happened, or what error code appeared?
+    validations:
+      required: true
+  - type: checkboxes
+    id: public_check
+    attributes:
+      label: Vor dem Absenden / Before submitting
+      options:
+        - label: Meine Meldung enthält keine vertraulichen Inhalte. / My report contains no confidential information.
+          required: true
